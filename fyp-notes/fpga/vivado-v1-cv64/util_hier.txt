@@ -1,0 +1,93 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.1 (lin64) Build 2552052 Fri May 24 14:47:09 MDT 2019
+| Date         : Mon Nov 16 15:23:29 2026
+| Host         : ArchRevo running 64-bit Arch Linux
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file /home/BlazeringNoctal/FYP/fyp/vivado/reports_cv64/util_hier.txt
+| Design       : cva6
+| Device       : 7a100tcsg324-1
+| Design State : Synthesized
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-----------------------------------------------------------------+----------------------------------+------------+------------+---------+------+-------+--------+--------+--------------+
+|                             Instance                            |              Module              | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP48 Blocks |
++-----------------------------------------------------------------+----------------------------------+------------+------------+---------+------+-------+--------+--------+--------------+
+| cva6                                                            |                            (top) |      53885 |      53885 |       0 |    0 | 23842 |     36 |      0 |           27 |
+|   (cva6)                                                        |                            (top) |          4 |          4 |       0 |    0 |     2 |      0 |      0 |            0 |
+|   csr_regfile_i                                                 |                      csr_regfile |       2309 |       2309 |       0 |    0 |  1666 |      0 |      0 |            0 |
+|   ex_stage_i                                                    |                         ex_stage |      22736 |      22736 |       0 |    0 |  8164 |      0 |      0 |           27 |
+|     (ex_stage_i)                                                |                         ex_stage |          0 |          0 |       0 |    0 |    81 |      0 |      0 |            0 |
+|     csr_buffer_i                                                |                       csr_buffer |       1118 |       1118 |       0 |    0 |    19 |      0 |      0 |            0 |
+|     fpu_gen.fpu_i                                               |                         fpu_wrap |      12788 |      12788 |       0 |    0 |  2265 |      0 |      0 |           11 |
+|       (fpu_gen.fpu_i)                                           |                         fpu_wrap |          0 |          0 |       0 |    0 |   214 |      0 |      0 |            0 |
+|       fpu_gen.i_fpnew_bulk                                      |                        fpnew_top |      12788 |      12788 |       0 |    0 |  2051 |      0 |      0 |           11 |
+|     i_mult                                                      |                             mult |        746 |        746 |       0 |    0 |   388 |      0 |      0 |           16 |
+|       (i_mult)                                                  |                             mult |          0 |          0 |       0 |    0 |     1 |      0 |      0 |            0 |
+|       i_div                                                     |                           serdiv |        403 |        403 |       0 |    0 |   209 |      0 |      0 |            0 |
+|       i_multiplier                                              |                       multiplier |        343 |        343 |       0 |    0 |   178 |      0 |      0 |           16 |
+|     lsu_i                                                       |                  load_store_unit |       8084 |       8084 |       0 |    0 |  5411 |      0 |      0 |            0 |
+|       gen_mmu.i_cva6_mmu                                        |                         cva6_mmu |       4513 |       4513 |       0 |    0 |  3535 |      0 |      0 |            0 |
+|       i_load_unit                                               |                        load_unit |        318 |        318 |       0 |    0 |   158 |      0 |      0 |            0 |
+|       i_pipe_reg_load                                           |                        shift_reg |       1711 |       1711 |       0 |    0 |   149 |      0 |      0 |            0 |
+|       i_pmp_data_if                                             |                      pmp_data_if |        191 |        191 |       0 |    0 |     0 |      0 |      0 |            0 |
+|       i_store_unit                                              |                       store_unit |        760 |        760 |       0 |    0 |  1257 |      0 |      0 |            0 |
+|       lsu_bypass_i                                              |                       lsu_bypass |        677 |        677 |       0 |    0 |   312 |      0 |      0 |            0 |
+|   gen_cache_wt.i_cache_subsystem                                |               wt_cache_subsystem |       6140 |       6140 |       0 |    0 |  2488 |     36 |      0 |            0 |
+|     i_adapter                                                   |                   wt_axi_adapter |       1546 |       1546 |       0 |    0 |   709 |      0 |      0 |            0 |
+|       (i_adapter)                                               |                   wt_axi_adapter |       1198 |       1198 |       0 |    0 |   277 |      0 |      0 |            0 |
+|       i_axi_shim                                                |                         axi_shim |          5 |          5 |       0 |    0 |     2 |      0 |      0 |            0 |
+|       i_b_fifo                                                  |     cva6_fifo_v3__parameterized3 |         34 |         34 |       0 |    0 |    15 |      0 |      0 |            0 |
+|       i_dcache_data_fifo                                        |     cva6_fifo_v3__parameterized1 |        137 |        137 |       0 |    0 |   266 |      0 |      0 |            0 |
+|       i_icache_data_fifo                                        |     cva6_fifo_v3__parameterized0 |         61 |         61 |       0 |    0 |   112 |      0 |      0 |            0 |
+|       i_rd_dcache_id                                            |     cva6_fifo_v3__parameterized2 |         14 |         14 |       0 |    0 |    15 |      0 |      0 |            0 |
+|       i_rd_icache_id                                            |  cva6_fifo_v3__parameterized2_99 |          6 |          6 |       0 |    0 |     3 |      0 |      0 |            0 |
+|       i_rr_arb_tree                                             |      rr_arb_tree__parameterized3 |         72 |         72 |       0 |    0 |     4 |      0 |      0 |            0 |
+|       i_wr_dcache_id                                            | cva6_fifo_v3__parameterized2_100 |         19 |         19 |       0 |    0 |    15 |      0 |      0 |            0 |
+|     i_cva6_icache                                               |                      cva6_icache |        398 |        398 |       0 |    0 |   136 |     12 |      0 |            0 |
+|       (i_cva6_icache)                                           |                      cva6_icache |        101 |        101 |       0 |    0 |   128 |      0 |      0 |            0 |
+|       gen_sram[0].data_sram                                     |       sram_cache__parameterized0 |         34 |         34 |       0 |    0 |     0 |      2 |      0 |            0 |
+|       gen_sram[0].tag_sram                                      |                       sram_cache |         62 |         62 |       0 |    0 |     0 |      1 |      0 |            0 |
+|       gen_sram[1].data_sram                                     |    sram_cache__parameterized0_64 |         34 |         34 |       0 |    0 |     0 |      2 |      0 |            0 |
+|       gen_sram[1].tag_sram                                      |                    sram_cache_65 |         17 |         17 |       0 |    0 |     0 |      1 |      0 |            0 |
+|       gen_sram[2].data_sram                                     |    sram_cache__parameterized0_66 |         34 |         34 |       0 |    0 |     0 |      2 |      0 |            0 |
+|       gen_sram[2].tag_sram                                      |                    sram_cache_67 |         23 |         23 |       0 |    0 |     0 |      1 |      0 |            0 |
+|       gen_sram[3].data_sram                                     |    sram_cache__parameterized0_68 |         36 |         36 |       0 |    0 |     0 |      2 |      0 |            0 |
+|       gen_sram[3].tag_sram                                      |                    sram_cache_69 |         50 |         50 |       0 |    0 |     0 |      1 |      0 |            0 |
+|       i_lfsr                                                    |                             lfsr |          7 |          7 |       0 |    0 |     8 |      0 |      0 |            0 |
+|     i_wt_dcache                                                 |                        wt_dcache |       4196 |       4196 |       0 |    0 |  1643 |     24 |      0 |            0 |
+|       gen_rd_ports[0].i_wt_dcache_ctrl                          |                   wt_dcache_ctrl |        104 |        104 |       0 |    0 |    67 |      0 |      0 |            0 |
+|       gen_rd_ports[1].i_wt_dcache_ctrl                          |                 wt_dcache_ctrl_1 |        112 |        112 |       0 |    0 |    72 |      0 |      0 |            0 |
+|       i_wt_dcache_mem                                           |                    wt_dcache_mem |        437 |        437 |       0 |    0 |    15 |     24 |      0 |            0 |
+|       i_wt_dcache_missunit                                      |               wt_dcache_missunit |        682 |        682 |       0 |    0 |   138 |      0 |      0 |            0 |
+|       i_wt_dcache_wbuffer                                       |                wt_dcache_wbuffer |       2861 |       2861 |       0 |    0 |  1351 |      0 |      0 |            0 |
+|   gen_perf_counter.perf_counters_i                              |                    perf_counters |        429 |        429 |       0 |    0 |   414 |      0 |      0 |            0 |
+|   i_frontend                                                    |                         frontend |       3110 |       3110 |       0 |    0 |  3951 |      0 |      0 |            0 |
+|     (i_frontend)                                                |                         frontend |         33 |         33 |       0 |    0 |   243 |      0 |      0 |            0 |
+|     bht_gen.i_bht                                               |                              bht |        171 |        171 |       0 |    0 |   384 |      0 |      0 |            0 |
+|     btb_gen.i_btb                                               |                              btb |        602 |        602 |       0 |    0 |  2080 |      0 |      0 |            0 |
+|     i_instr_queue                                               |                      instr_queue |       1329 |       1329 |       0 |    0 |  1030 |      0 |      0 |            0 |
+|       (i_instr_queue)                                           |                      instr_queue |          2 |          2 |       0 |    0 |    68 |      0 |      0 |            0 |
+|       gen_instr_fifo[0].i_fifo_instr_data                       |     cva6_fifo_v3__parameterized4 |        125 |        125 |       0 |    0 |   415 |      0 |      0 |            0 |
+|       gen_instr_fifo[1].i_fifo_instr_data                       |   cva6_fifo_v3__parameterized4_0 |       1159 |       1159 |       0 |    0 |   415 |      0 |      0 |            0 |
+|       i_fifo_address                                            |     cva6_fifo_v3__parameterized5 |         43 |         43 |       0 |    0 |   132 |      0 |      0 |            0 |
+|     i_instr_realign                                             |                    instr_realign |        975 |        975 |       0 |    0 |    84 |      0 |      0 |            0 |
+|     ras_gen.i_ras                                               |                              ras |          0 |          0 |       0 |    0 |   130 |      0 |      0 |            0 |
+|   id_stage_i                                                    |                         id_stage |        509 |        509 |       0 |    0 |   358 |      0 |      0 |            0 |
+|   issue_stage_i                                                 |                      issue_stage |      19403 |      19403 |       0 |    0 |  6799 |      0 |      0 |            0 |
+|     i_issue_read_operands                                       |              issue_read_operands |      14500 |      14500 |       0 |    0 |  4431 |      0 |      0 |            0 |
+|       (i_issue_read_operands)                                   |              issue_read_operands |      11428 |      11428 |       0 |    0 |   399 |      0 |      0 |            0 |
+|       float_regfile_gen.gen_asic_fp_regfile.i_ariane_fp_regfile |   ariane_regfile__parameterized0 |       1857 |       1857 |       0 |    0 |  2048 |      0 |      0 |            0 |
+|       gen_asic_regfile.i_ariane_regfile                         |                   ariane_regfile |       1215 |       1215 |       0 |    0 |  1984 |      0 |      0 |            0 |
+|     i_scoreboard                                                |                       scoreboard |       4903 |       4903 |       0 |    0 |  2368 |      0 |      0 |            0 |
++-----------------------------------------------------------------+----------------------------------+------------+------------+---------+------+-------+--------+--------+--------------+
+
+

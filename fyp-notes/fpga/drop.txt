@@ -1,0 +1,7 @@
+/home/BlazeringNoctal/FYP/fyp/cva6/core/include/instr_tracer_pkg.sv
+/home/BlazeringNoctal/FYP/fyp/cva6/common/local/util/instr_tracer.sv
+/home/BlazeringNoctal/FYP/fyp/cva6/vendor/pulp-platform/tech_cells_generic/src/rtl/tc_sram.sv
+/home/BlazeringNoctal/FYP/fyp/cva6/common/local/util/tc_sram_wrapper.sv
+/home/BlazeringNoctal/FYP/fyp/cva6/core/cache_subsystem/hpdcache/rtl/src/common/macros/behav/hpdcache_sram_1rw.sv
+/home/BlazeringNoctal/FYP/fyp/cva6/core/cache_subsystem/hpdcache/rtl/src/common/macros/behav/hpdcache_sram_wbyteenable_1rw.sv
+/home/BlazeringNoctal/FYP/fyp/cva6/core/cache_subsystem/hpdcache/rtl/src/common/macros/behav/hpdcache_sram_wmask_1rw.sv
