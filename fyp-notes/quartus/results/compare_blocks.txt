@@ -1,0 +1,33 @@
+block                                                orig ALUT trim ALUT orig reg trim reg orig DSP trim DSP
+cva6_fit_top                                             59500     49761    19086    14629       22       22
+  i_cva6                                                 59499     49760    19086    14629       22       22
+    commit_stage_i                                         135       132        0        0        0        0
+    controller_i                                             4         3        0        0        0        0
+    csr_regfile_i                                         5106      4559     1661     1209        2        2
+    ex_stage_i                                           32667     25098     8147     4651       16       16
+      aes_gen.aes_i                                       2232         -        0        -        0        -
+      alu_wrapper_i                                       2327      2053        0        0        0        0
+      branch_unit_i                                        232       232        0        0        0        0
+      csr_buffer_i                                           1         1       13       13        0        0
+      fpu_gen.fpu_i                                      13286     13290     2243     2243        5        5
+      lsu_i                                               9624      5573     5395     1980        2        2
+      i_mult                                              2375      2348      415      415        9        9
+    i_frontend                                            3176      3150     1854     1845        0        0
+      bht_gen.i_bht                                       1083      1083      384      384        0        0
+      btb_gen.i_btb                                        139       139        0        0        0        0
+      i_instr_queue                                        707       703     1030     1022        0        0
+      i_instr_realign                                      116       115       80       80        0        0
+      gen_instr_scan[0].i_instr_scan                        22        23        0        0        0        0
+      gen_instr_scan[1].i_instr_scan                        10        10        0        0        0        0
+      ras_gen.i_ras                                         71        71      130      130        0        0
+    id_stage_i                                             816       732      276      272        0        0
+      genblk1.genblk1[0].compressed_decoder_i              198       198        0        0        0        0
+      genblk2[0].decoder_i                                 608       521        0        0        0        0
+    issue_stage_i                                         7903      7742     4229     4225        2        2
+      i_issue_read_operands                               5513      5382     1820     1816        2        2
+      i_scoreboard                                        2390      2360     2409     2409        0        0
+    gen_perf_counter.perf_counters_i                       911         -      414        -        0        -
+    gen_cache_wt.i_cache_subsystem                        8655      8219     2505     2427        2        2
+      i_cva6_icache                                        384       364      138      137        0        0
+      i_adapter                                            650       650      710      710        0        0
+      i_wt_dcache                                         7621      7205     1657     1580        2        2

@@ -1,0 +1,17 @@
+Analysis & Synthesis Status : Successful - Mon Dec 28 03:33:56 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : b
+Top-level Entity Name : cva6_fit_top
+Family : Cyclone V
+Logic utilization (in ALMs) : N/A
+Total registers : 19086
+Total pins : 2
+Total virtual pins : 685
+Total block memory bits : 554,016
+Total DSP Blocks : 22
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 0
+Total DLLs : 0

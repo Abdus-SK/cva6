@@ -1,0 +1,11 @@
+set_global_assignment -name FAMILY "Cyclone V"
+set_global_assignment -name DEVICE 5CSXFC6D6F31C6
+set_global_assignment -name TOP_LEVEL_ENTITY ara_fit_top
+set_global_assignment -name SYSTEMVERILOG_FILE fixed.v
+set_global_assignment -name SDC_FILE a.sdc
+set_instance_assignment -name VIRTUAL_PIN ON -to acc_req_i*
+set_instance_assignment -name VIRTUAL_PIN ON -to acc_resp_o*
+set_instance_assignment -name VIRTUAL_PIN ON -to axi_req_o*
+set_instance_assignment -name VIRTUAL_PIN ON -to axi_resp_i*
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 4
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files

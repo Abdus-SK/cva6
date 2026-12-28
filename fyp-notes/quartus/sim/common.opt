@@ -1,0 +1,1 @@
+--cc --exe --no-assert --build -j 2 -O3 --x-assign fast --x-initial unique -Wno-fatal -Wno-lint -Wno-style -Wno-UNOPTFLAT -Wno-MULTIDRIVEN -Wno-BLKANDNBLK --top-module tb_top -CFLAGS -O2

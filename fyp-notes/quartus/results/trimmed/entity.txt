@@ -1,0 +1,31 @@
+block                                                             ALMs     ALUTs     regs  M10K  DSP
+cva6_fit_top                                                   33553.0     49786    16804    96   22
+  i_cva6|                                                      33209.9     49785    16804    96   22
+    commit_stage_i|                                               78.0       132        0     0    0
+    controller_i|                                                  1.6         3        0     0    0
+    csr_regfile_i|                                              3079.9      4561     1679     0    2
+    ex_stage_i|                                                15545.9     25110     5118     0   16
+      alu_wrapper_i|                                            1349.3      2053        0     0    0
+      branch_unit_i|                                             121.7       232        0     0    0
+      csr_buffer_i|                                                4.2         1       15     0    0
+      fpu_gen.fpu_i|                                            8084.9     13298     2540     0    5
+      lsu_i|                                                    3773.9      5577     2100     0    2
+      i_mult|                                                   1317.2      2348      463     0    9
+    i_frontend|                                                 2070.1      3151     1880     4    0
+      bht_gen.i_bht|                                             633.8      1083      403     0    0
+      btb_gen.i_btb|                                              66.8       139        0     4    0
+      i_instr_queue|                                             553.3       703     1038     0    0
+      i_instr_realign|                                            64.4       116       80     0    0
+      gen_instr_scan[0].i_instr_scan|                             10.7        23        0     0    0
+      gen_instr_scan[1].i_instr_scan|                              5.3        10        0     0    0
+      ras_gen.i_ras|                                              59.2        71      130     0    0
+    id_stage_i|                                                  472.8       732      313     0    0
+      genblk1.genblk1[0].compressed_decoder_i|                   127.0       198        0     0    0
+      genblk2[0].decoder_i|                                      262.5       521        0     0    0
+    issue_stage_i|                                              6099.8      7752     4786    20    2
+      i_issue_read_operands|                                    3810.4      5392     1859    20    2
+      i_scoreboard|                                             2289.3      2360     2927     0    0
+    gen_cache_wt.i_cache_subsystem|                             5776.3      8219     3028    72    2
+      i_cva6_icache|                                             268.7       364      163    24    0
+      i_adapter|                                                 470.2       650      710     0    0
+      i_wt_dcache|                                              5037.4      7205     2155    48    2
